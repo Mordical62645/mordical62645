@@ -1,33 +1,103 @@
 ```
 Hi, I'm Tonyo
 │
-├─ Role
-│   ├─ IT Student from the Philippines
-│   └─ Building a strong generalist foundation across IT with a
-│      focus on networking, system administration, and homelabbing
+├── Professional Background
+│   ├── IT Graduate
+│   └── L2 Application Support Engineer
+│       ├── Navisite
+│       ├── ServiceNow
+│       ├── Delinea
+│       └── Microsoft Azure
 │
-└─ Tech Stack
-    ├─ Networking
-    │   ├─ Network Troubleshooting (VPN, connectivity)
-    │   ├─ Router & Mesh Network Configuration (TP-Link)
-    │   ├─ WAN Management
-    │   └─ Tailscale VPN
+├── Technical Experience & Skills
+│   │
+│   ├── 1. Networking
+│   │   ├── Professional Experience
+│   │   │   └── NOC Internship
+│   │   │       └── Network Troubleshooting
+│   │   │           ├── VPN Connectivity
+│   │   │           └── Endpoint Connectivity
+│   │   │
+│   │   └── Homelab
+│   │       ├── Router Configuration & Management (TP-Link)
+│   │       ├── Mesh Network Configuration & Management
+│   │       └── Tailscale VPN
+│   │
+│   ├── 2. Cloud, Systems & Infrastructure
+│   │   │
+│   │   ├── Professional Experience
+│   │   │   └── L2 Application Support Engineer
+│   │   │       ├── Operating Systems
+│   │   │       │   ├── Windows Server 2019 & 2022
+│   │   │       │   ├── RHEL
+│   │   │       │   └── Rocky Linux
+│   │   │       │
+│   │   │       └── Server Administration & Support
+│   │   │           └── Azure
+│   │   │               ├── Service Management
+│   │   │               │   └── Navisite / ServiceNow
+│   │   │               ├── OS Patching
+│   │   │               │   └── Azure Update Manager
+│   │   │               │       ├── Alert Suppression
+│   │   │               │       └── OS Disk Snapshots
+│   │   │               ├── Vulnerability Remediation
+│   │   │               ├── VM Access Management (Delinea)
+│   │   │               └── Alert Handling
+│   │   │                   └── Resource Health & Monitoring
+│   │   │
+│   │   └── Homelab
+│   │       ├── Operating Systems
+│   │       │   ├── Debian Linux
+│   │       │   ├── Arch Linux
+│   │       │   └── Windows Workstation
+│   │       │
+│   │       ├── Server Administration
+│   │       │   ├── Server Management
+│   │       │   ├── User & Permission Management
+│   │       │   ├── Storage & File Systems
+│   │       │   ├── NAS Management
+│   │       │   └── Resource Monitoring
+│   │       │
+│   │       ├── Virtualization & Containerization
+│   │       │   ├── Virtual Machines
+│   │       │   │   ├── Type 1 Hypervisor
+│   │       │   │   │   └── Microsoft Hyper-V
+│   │       │   │   └── Type 2 Hypervisor
+│   │       │   │       └── Oracle VM VirtualBox
+│   │       │   └── Container Management
+│   │       │       └── Docker / Docker Compose
+│   │       │
+│   │       ├── Backup & Recovery
+│   │       │   ├── System Snapshots
+│   │       │   └── Backup Management
+│   │       │
+│   │       └── Self-hosted Services
+│   │           ├── Jellyfin
+│   │           ├── Immich
+│   │           ├── Serverus (Homebrewed)
+│   │           └── NAS Services
+│   │
+│   ├── 3. Hardware & Computer Systems
+│   │   ├── Computer Assembly
+│   │   ├── Hardware Troubleshooting
+│   │   ├── Legacy System Maintenance
+│   │   └── E-waste Repurposing
+│   │
+│   └── 4. Development & Automation
+│       ├── Git
+│       ├── GitHub
+│       └── AI-assisted Automation
+│
+└── Certifications & Professional Development
     │
-    ├─ Systems & Infrastructure
-    │   ├─ Linux (Debian, Arch)
-    │   ├─ Raspberry Pi
-    │   ├─ Docker
-    │   └─ Self-hosted Services (Jellyfin, Serverus, NAS)
+    ├── Completed Certifications
+    │   ├── Certified Partner Specialist – Gemini Enterprise Deployment
+    │   └── Certified Partner Specialist – Gemini Enterprise Agent Development
     │
-    ├─ Hardware
-    │   ├─ Computer Assembly & Troubleshooting
-    │   └─ Legacy Systems & E-waste Repurposing
+    ├── Ongoing Certifications
+    │   └── AZ-900
     │
-    ├─ Scripting & CLI
-    │   ├─ Bash
-    │   └─ PowerShell
-    │
-    └─ Tools
-        ├─ Git / GitHub
-        └─ Neovim (Lazyvim)
+    └── Planned Certifications
+        ├── AZ-104
+        └── GCP Professional
 ```
