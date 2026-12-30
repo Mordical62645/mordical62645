@@ -1,3 +1,16 @@
+## 🔗 Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/marco-antonio-tecson-554bb829b/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="YOUR_DISCORD_LINK">
+    <img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+</p>
 ```
 Hi, I'm Tonyo
 │
